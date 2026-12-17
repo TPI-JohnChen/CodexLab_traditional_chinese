@@ -24,7 +24,7 @@ def read_tasks(
     q: str | None = Query(
         default=None,
         min_length=1,
-        description="Case-insensitive keyword search.",
+        description="Case-insensitive keyword search in task titles and descriptions.",
     ),
 ) -> list[Task]:
     return list_tasks(status=status, q=q)
